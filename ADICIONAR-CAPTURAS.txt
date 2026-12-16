@@ -1,0 +1,11 @@
+CAPTURAS DE TELA PENDENTES
+
+Crie a pasta evidencias/capturas/ e adicione imagens PNG ou JPG que mostrem:
+1. Página principal Planner IA e as cinco bases no Notion.
+2. Base Plano de Ação e propriedades relevantes.
+3. Página Habilidades do Assistente com os cinco roteiros.
+4. Respostas dos testes no ChatGPT.
+5. Relatório de testes e critérios de aceitação.
+
+Antes de publicar, remova e-mails, telefones, dados pessoais e informações confidenciais.
+Não use imagens ilustrativas como se fossem evidências reais. Identifique simulações como simulações.
